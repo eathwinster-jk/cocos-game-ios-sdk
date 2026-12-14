@@ -11,13 +11,13 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "CocosGameSDK",
-            url: "https://github.com/eathwinster-jk/cocos-game-ios-sdk/releases/download/0.8.6/CocosGameSDK-0.8.6.xcframework.zip",
-            checksum: "f4cb3c99c869d48d89b16c8bba9287c32cb456655fb4bbbe3ed1cd09e580f5b6"
+            url: "https://github.com/eathwinster-jk/cocos-game-ios-sdk/releases/download/0.8.7/CocosGameSDK-0.8.7.xcframework.zip",
+            checksum: "2bb8f01625d5e978e94158823bff76a189b60b138b512cc0a7ccc7d7492a33b1"
         ),
         .binaryTarget(
             name: "CocosGameHotUpdate",
-            url: "https://github.com/eathwinster-jk/cocos-game-ios-sdk/releases/download/0.8.6/CocosGameHotUpdate-0.8.6.xcframework.zip",
-            checksum: "423469aaae3a0a629db2fbac64f8fd0a1ff3217fd5357c9ea796d456eb770398"
+            url: "https://github.com/eathwinster-jk/cocos-game-ios-sdk/releases/download/0.8.7/CocosGameHotUpdate-0.8.7.xcframework.zip",
+            checksum: "2099bdf64858401c17be73f905b09f4696a28153fc1ca88f56cc0f3d31256207"
         ),
     ]
 )
